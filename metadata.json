@@ -1,0 +1,6 @@
+{
+  "name": "Kade Advisory — Executive Business Planification & Financial Strategy",
+  "description": "Independent executive advisory for established dentists, attorneys, luxury real estate brokers, travel founders, and app builders. Business planification, financial structure, and deal-closing strategy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
