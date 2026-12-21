@@ -9,6 +9,17 @@ export default defineConfig(() => {
     plugins: [
       react(),
       tailwindcss(),
+      // Keeps raw /index.html working in direct ZIP readers (inline CSS + public/assets/ paths)
+      // while Vite dev & production dist/ builds use standard /assets/ paths and Vite's CSS bundle.
+      {
+        name: 'normalize-prerendered-index',
+        transformIndexHtml(html: string): string {
+          return html
+            .replace(/\s*<style data-prerender-styles="true">[\s\S]*?<\/style>/g, '')
+            .replace(/\s*<script data-static-interactive="true">[\s\S]*?<\/script>/g, '')
+            .replace(/(src|href)="public\/assets\//g, '$1="/assets/');
+        },
+      },
       // Copies src/assets into dist/ so root-relative URLs like
       // "/src/assets/images/..." (e.g. generate_image output) still resolve
       // in production builds. Do not remove.
