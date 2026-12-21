@@ -226,7 +226,8 @@ test('Accenture Song defines visualLayout with curated PDF imagery and metrics',
   assert.equal(accenture.visualLayout.galleryRowOne.length, 2);
   assert.equal(accenture.visualLayout.galleryRowTwo.length, 2);
   assert.equal(accenture.visualLayout.impactMetrics.length, 3);
-  assert.ok(accenture.visualLayout.brandsStrip?.src.startsWith('/assets/accenture/'));
+  assert.ok(accenture.visualLayout.brandsStrip?.src.startsWith('/assets/aistudio/'));
+  assert.ok(accenture.visualLayout.brandsStrip?.src.endsWith('.webp'));
 });
 
 test('AURA_VIDEO_CREATIVES defines smile and suites ads with 3 spoken script beats and valid imagery', () => {
@@ -239,7 +240,7 @@ test('AURA_VIDEO_CREATIVES defines smile and suites ads with 3 spoken script bea
   assert.equal(smile.videoSrc, '/assets/aistudio/45345dr_295360b8.mp4');
   assert.equal(
     smile.posterSrc,
-    '/assets/aistudio/Screenshot_2026-12-19_at_18.52.18_7e09350f.png'
+    '/assets/aistudio/Screenshot_2026-12-19_at_18.52.18_7e09350f.webp'
   );
   assert.equal(suites.videoSrc, undefined);
 

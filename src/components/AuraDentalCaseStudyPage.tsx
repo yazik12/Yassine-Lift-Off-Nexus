@@ -927,7 +927,7 @@ export function AuraDentalCaseStudyPage({ study }: AuraDentalCaseStudyPageProps)
               <div className="relative h-64 overflow-hidden border-b border-[#D9D6CE] bg-[#EAE7DF]">
                 {/* SWAP WITH REAL PHOTO/ASSET: Boutique single-studio interior before multi-city commercial scaling */}
                 <img
-                  src="/src/assets/images/venture_aura_dental_1797530499544.jpg"
+                  src="/assets/aistudio/venture_aura_dental_1797530499544_2518f78e.webp"
                   alt="Boutique cosmetic dental consultation room prior to multi-studio commercial expansion"
                   loading="lazy"
                   decoding="async"
@@ -1434,7 +1434,7 @@ export function AuraDentalCaseStudyPage({ study }: AuraDentalCaseStudyPageProps)
                 type="button"
                 onClick={() =>
                   setExpanded({
-                    src: '/src/assets/images/aura_suite_corridor_1797714434068.jpg',
+                    src: '/assets/aistudio/aura_suite_corridor_1797714434068_90708507.webp',
                     alt: 'Luxury flagship multi-studio interior corridor mirroring New York, Beverly Hills and Dubai clinical prestige',
                     label: '01 · Flagship Multi-Studio Architecture',
                     caption:
@@ -1446,7 +1446,7 @@ export function AuraDentalCaseStudyPage({ study }: AuraDentalCaseStudyPageProps)
               >
                 {/* SWAP WITH REAL PHOTO/ASSET: Flagship studio architecture matching NYC / Beverly Hills / Dubai locations */}
                 <img
-                  src="/src/assets/images/aura_suite_corridor_1797714434068.jpg"
+                  src="/assets/aistudio/aura_suite_corridor_1797714434068_90708507.webp"
                   alt="Luxury flagship multi-studio interior corridor mirroring New York, Beverly Hills and Dubai clinical prestige"
                   loading="lazy"
                   decoding="async"
@@ -1514,7 +1514,7 @@ export function AuraDentalCaseStudyPage({ study }: AuraDentalCaseStudyPageProps)
                   type="button"
                   onClick={() =>
                     setExpanded({
-                      src: '/src/assets/images/aura_smile_consultation_1797714434316.jpg',
+                      src: '/assets/aistudio/aura_smile_consultation_1797714434316_af5bb6d8.webp',
                       alt: 'Porcelain veneer shade matching and Digital Smile Design preview during luxury consultation',
                       label: '03 · Digital Smile Design Consultation',
                       caption:
@@ -1526,7 +1526,7 @@ export function AuraDentalCaseStudyPage({ study }: AuraDentalCaseStudyPageProps)
                 >
                   {/* SWAP WITH REAL PHOTO/ASSET: Digital Smile Design & ceramic shade consultation room */}
                   <img
-                    src="/src/assets/images/aura_smile_consultation_1797714434316.jpg"
+                    src="/assets/aistudio/aura_smile_consultation_1797714434316_af5bb6d8.webp"
                     alt="Porcelain veneer shade matching and Digital Smile Design preview during luxury consultation"
                     loading="lazy"
                     decoding="async"

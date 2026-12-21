@@ -107,21 +107,38 @@ export function VisualCaseStudyPage({ study }: VisualCaseStudyPageProps) {
                   className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center"
                 />
               )}
-              <img
-                src={layout.heroImage.src}
-                alt={layout.heroImage.alt}
-                width={256}
-                height={527}
-                fetchPriority="high"
-                decoding="async"
-                className={`relative z-10 mx-auto max-h-[540px] ${
-                  layout.heroImage.backdropSrc
-                    ? 'w-auto max-w-full py-5 sm:py-7'
-                    : layout.heroImage.fit === 'contain'
-                      ? 'w-full object-contain p-4 sm:p-8'
-                      : 'w-full object-cover'
-                } ${layout.heroImage.objectPosition ?? 'object-center'} transition-transform duration-500 ease-out group-hover:scale-[1.015]`}
-              />
+              {layout.heroImage.src.endsWith('.mp4') ? (
+                <video
+                  src={layout.heroImage.src}
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  className={`relative z-10 mx-auto max-h-[540px] ${
+                    layout.heroImage.backdropSrc
+                      ? 'w-auto max-w-full py-5 sm:py-7'
+                      : layout.heroImage.fit === 'contain'
+                        ? 'w-full object-contain p-4 sm:p-8'
+                        : 'w-full object-cover'
+                  } ${layout.heroImage.objectPosition ?? 'object-center'} transition-transform duration-500 ease-out group-hover:scale-[1.015]`}
+                />
+              ) : (
+                <img
+                  src={layout.heroImage.src}
+                  alt={layout.heroImage.alt}
+                  width={256}
+                  height={527}
+                  fetchPriority="high"
+                  decoding="async"
+                  className={`relative z-10 mx-auto max-h-[540px] ${
+                    layout.heroImage.backdropSrc
+                      ? 'w-auto max-w-full py-5 sm:py-7'
+                      : layout.heroImage.fit === 'contain'
+                        ? 'w-full object-contain p-4 sm:p-8'
+                        : 'w-full object-cover'
+                  } ${layout.heroImage.objectPosition ?? 'object-center'} transition-transform duration-500 ease-out group-hover:scale-[1.015]`}
+                />
+              )}
               <span className="absolute right-4 bottom-4 z-20 inline-flex items-center gap-1.5 border border-[#E6D5CE] bg-white/92 px-3 py-1.5 font-mono text-[11px] tracking-[0.06em] text-[#231F1E] backdrop-blur-sm transition-colors group-hover:bg-[#1F1B1A] group-hover:text-white">
                 <Expand className="h-3 w-3" aria-hidden="true" />
                 <span>Inspect</span>
@@ -261,15 +278,28 @@ export function VisualCaseStudyPage({ study }: VisualCaseStudyPageProps) {
                   aria-label={`Expand visual: ${asset.label}`}
                   className={`group relative block w-full overflow-hidden text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#A66244] ${surfaceClass(asset.surface)}`}
                 >
-                  <img
-                    src={asset.src}
-                    alt={asset.alt}
-                    loading="lazy"
-                    decoding="async"
-                    className={`aspect-[16/10] w-full ${
-                      asset.fit === 'contain' ? 'object-contain p-3' : 'object-cover'
-                    } ${asset.objectPosition ?? 'object-center'} transition-transform duration-500 ease-out group-hover:scale-[1.02]`}
-                  />
+                  {asset.src.endsWith('.mp4') ? (
+                    <video
+                      src={asset.src}
+                      autoPlay
+                      loop
+                      muted
+                      playsInline
+                      className={`aspect-[16/10] w-full ${
+                        asset.fit === 'contain' ? 'object-contain p-3' : 'object-cover'
+                      } ${asset.objectPosition ?? 'object-center'} transition-transform duration-500 ease-out group-hover:scale-[1.02]`}
+                    />
+                  ) : (
+                    <img
+                      src={asset.src}
+                      alt={asset.alt}
+                      loading="lazy"
+                      decoding="async"
+                      className={`aspect-[16/10] w-full ${
+                        asset.fit === 'contain' ? 'object-contain p-3' : 'object-cover'
+                      } ${asset.objectPosition ?? 'object-center'} transition-transform duration-500 ease-out group-hover:scale-[1.02]`}
+                    />
+                  )}
                   <span className="absolute right-3 bottom-3 inline-flex items-center gap-1 border border-[#E6D5CE] bg-white/92 px-2.5 py-1 font-mono text-[10px] tracking-[0.06em] text-[#231F1E] backdrop-blur-sm transition-colors group-hover:bg-[#1F1B1A] group-hover:text-white">
                     <Expand className="h-3 w-3" aria-hidden="true" />
                     <span>View</span>
@@ -585,14 +615,28 @@ export function VisualCaseStudyPage({ study }: VisualCaseStudyPageProps) {
                   className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center"
                 />
               )}
-              <img
-                src={expandedAsset.src}
-                alt={expandedAsset.alt}
-                decoding="async"
-                className={`relative z-10 mx-auto max-h-[76vh] object-contain ${
-                  expandedAsset.backdropSrc ? 'w-auto max-w-full py-4' : 'w-full'
-                }`}
-              />
+              {expandedAsset.src.endsWith('.mp4') ? (
+                <video
+                  src={expandedAsset.src}
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  controls
+                  className={`relative z-10 mx-auto max-h-[76vh] object-contain ${
+                    expandedAsset.backdropSrc ? 'w-auto max-w-full py-4' : 'w-full'
+                  }`}
+                />
+              ) : (
+                <img
+                  src={expandedAsset.src}
+                  alt={expandedAsset.alt}
+                  decoding="async"
+                  className={`relative z-10 mx-auto max-h-[76vh] object-contain ${
+                    expandedAsset.backdropSrc ? 'w-auto max-w-full py-4' : 'w-full'
+                  }`}
+                />
+              )}
             </div>
             <div className="border-t border-[#E6D5CE] bg-white px-5 py-4">
               <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#8F533B]">

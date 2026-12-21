@@ -38,7 +38,7 @@ export const AURA_VIDEO_CREATIVES: AuraAdCreative[] = [
     voiceStyle:
       'Calm, poised, luxury female cosmetic dentist speaking directly to camera with New York and Beverly Hills editorial authority',
     voiceName: 'Kore',
-    posterSrc: '/assets/aistudio/Screenshot_2026-12-19_at_18.52.18_7e09350f.png',
+    posterSrc: '/assets/aistudio/Screenshot_2026-12-19_at_18.52.18_7e09350f.webp',
     posterAlt:
       'Dr. Victoria Rose Veytsman inside her studio with a patient showcasing aesthetic smile transformation trust',
     beats: [
@@ -48,7 +48,7 @@ export const AURA_VIDEO_CREATIVES: AuraAdCreative[] = [
         line: 'Opens on a real bridal smile consultation—framing why lasting porcelain aesthetics start with gum health and structural integrity, not rushed cosmetic shortcuts.',
         spokenScript:
           'This patient presented to our practice with the goal of a beautiful smile for her wedding—and even more importantly, a healthy smile.',
-        sceneImageSrc: '/assets/aistudio/Screenshot_2026-12-19_at_18.52.18_7e09350f.png',
+        sceneImageSrc: '/assets/aistudio/Screenshot_2026-12-19_at_18.52.18_7e09350f.webp',
         sceneCaption: 'Direct-to-camera authority addressing real clinical foundations first.',
       },
       {
@@ -57,7 +57,7 @@ export const AURA_VIDEO_CREATIVES: AuraAdCreative[] = [
         line: 'Walks through laser gum recontouring, specialist coordination, and 22 handcrafted porcelain restorations glazed layer-by-layer by her master ceramist.',
         spokenScript:
           'We completed laser gum recontouring, specialist coordination, and twenty-two handcrafted porcelain restorations built layer by layer by our ceramist.',
-        sceneImageSrc: '/src/assets/images/aura_smile_consultation_1797714434316.jpg',
+        sceneImageSrc: '/assets/aistudio/aura_smile_consultation_1797714434316_af5bb6d8.webp',
         sceneCaption: 'Hand-layered ceramic artistry paired with precision clinical prep.',
       },
       {
@@ -82,7 +82,7 @@ export const AURA_VIDEO_CREATIVES: AuraAdCreative[] = [
     voiceStyle:
       'Warm, conversational, poised female studio founder speaking naturally to camera in an intimate room—relaxed unhurried New York editorial cadence with subtle natural pauses, never rushed or synthetic',
     voiceName: 'Kore',
-    posterSrc: '/src/assets/images/aura_ad_suites_poster_1797714432647.jpg',
+    posterSrc: '/assets/aistudio/aura_ad_suites_poster_1797714432647.webp',
     posterAlt:
       'Sunlit private marble and smoked oak flagship dental suite designed for bespoke cosmetic care',
     beats: [
@@ -92,7 +92,7 @@ export const AURA_VIDEO_CREATIVES: AuraAdCreative[] = [
         line: 'Spotlighting the difference between sterile high-volume dental chains and an intimate multi-city luxury studio brand.',
         spokenScript:
           'Scaling luxury cosmetic dentistry across three cities never works through volume clinics or diluted standards.',
-        sceneImageSrc: '/src/assets/images/aura_ad_suites_poster_1797714432647.jpg',
+        sceneImageSrc: '/assets/aistudio/aura_ad_suites_poster_1797714432647.webp',
         sceneCaption: 'Opening frame contrasting flagship boutique architecture with volume chains.',
       },
       {
@@ -101,7 +101,7 @@ export const AURA_VIDEO_CREATIVES: AuraAdCreative[] = [
         line: 'Showcasing private architectural suites and unified digital authority spanning Central Park South, Beverly Hills, and Dubai.',
         spokenScript:
           'From Central Park South to Beverly Hills and Dubai, every flagship studio pairs architectural hospitality with pre-qualified patient demand built through consistent authority.',
-        sceneImageSrc: '/src/assets/images/aura_suite_corridor_1797714434068.jpg',
+        sceneImageSrc: '/assets/aistudio/aura_suite_corridor_1797714434068_90708507.webp',
         sceneCaption: 'Repeatable flagship studio aesthetic anchored by incoming brand demand.',
       },
       {

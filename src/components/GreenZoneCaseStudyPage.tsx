@@ -92,7 +92,7 @@ export function GreenZoneCaseStudyPage({ study }: GreenZoneCaseStudyPageProps) {
         <div className="relative min-h-[460px] w-full sm:min-h-[520px] lg:min-h-[560px]">
           {/* Swap file: Hero photograph of Puerta de Alcalá and live Madrid Central traffic extracted from source PDF */}
           <img
-            src="/assets/greenzone/hero-madrid-puerta-alcala.png"
+            src="/assets/aistudio/hero-madrid-puerta-alcala_bc258d96.webp"
             alt="Puerta de Alcalá landmark in central Madrid surrounded by active taxis, buses, and urban commuter traffic"
             width={2200}
             height={912}
@@ -167,7 +167,7 @@ export function GreenZoneCaseStudyPage({ study }: GreenZoneCaseStudyPageProps) {
                   type="button"
                   onClick={() =>
                     setExpanded({
-                      src: '/assets/greenzone/madrid-park-air-quality.png',
+                      src: '/assets/aistudio/madrid-park-air-quality_10ac6218.webp',
                       alt: 'Madrid boulevard alongside El Retiro Park showing pedestrians, cyclists, and urban traffic sharing low-pollution corridors',
                       label: 'Madrid Urban Air Quality Context · Source PDF',
                       caption:
@@ -179,7 +179,7 @@ export function GreenZoneCaseStudyPage({ study }: GreenZoneCaseStudyPageProps) {
                 >
                   {/* Swap file: Real Madrid street, cyclists, and El Retiro Park air-quality context photo from source PDF */}
                   <img
-                    src="/assets/greenzone/madrid-park-air-quality.png"
+                    src="/assets/aistudio/madrid-park-air-quality_10ac6218.webp"
                     alt="Madrid boulevard alongside El Retiro Park showing pedestrians, cyclists, and urban traffic sharing low-pollution corridors"
                     loading="lazy"
                     decoding="async"
@@ -312,7 +312,7 @@ export function GreenZoneCaseStudyPage({ study }: GreenZoneCaseStudyPageProps) {
                 type="button"
                 onClick={() =>
                   setExpanded({
-                    src: '/assets/greenzone/vehicle-classification-app.png',
+                    src: '/assets/greenzone/vehicle-classification-app.webp',
                     alt: 'Badge-free vehicle classification module showing automatic emissions categorization for sedan, motorcycle, and bus vehicles',
                     label: 'Badge-Free Vehicle Classification · Source PDF',
                     caption:
@@ -324,7 +324,7 @@ export function GreenZoneCaseStudyPage({ study }: GreenZoneCaseStudyPageProps) {
               >
                 {/* Swap file: Vehicle classification mobile screens showing B, 0, and C categories from source PDF */}
                 <img
-                  src="/assets/greenzone/vehicle-classification-app.png"
+                  src="/assets/greenzone/vehicle-classification-app.webp"
                   alt="Badge-free vehicle classification module showing automatic emissions categorization for sedan, motorcycle, and bus vehicles"
                   loading="lazy"
                   decoding="async"
@@ -351,7 +351,7 @@ export function GreenZoneCaseStudyPage({ study }: GreenZoneCaseStudyPageProps) {
                 type="button"
                 onClick={() =>
                   setExpanded({
-                    src: '/assets/greenzone/green-zone-directory-mobile.png',
+                    src: '/assets/greenzone/green-zone-directory-mobile.webp',
                     alt: 'Mobile Green Zone directory overlaying the Madrid Central low-pollution perimeter with destination listings including El Retiro Park and Western Park',
                     label: 'Green Zone Destination Directory · Source PDF',
                     caption:
@@ -363,7 +363,7 @@ export function GreenZoneCaseStudyPage({ study }: GreenZoneCaseStudyPageProps) {
               >
                 {/* Swap file: Mobile Green Zone boundary map and park directory screen from source PDF */}
                 <img
-                  src="/assets/greenzone/green-zone-directory-mobile.png"
+                  src="/assets/greenzone/green-zone-directory-mobile.webp"
                   alt="Mobile Green Zone directory overlaying the Madrid Central low-pollution perimeter with destination listings including El Retiro Park and Western Park"
                   loading="lazy"
                   decoding="async"
@@ -397,7 +397,7 @@ export function GreenZoneCaseStudyPage({ study }: GreenZoneCaseStudyPageProps) {
                 type="button"
                 onClick={() =>
                   setExpanded({
-                    src: '/assets/greenzone/in-car-tablet-navigation.png',
+                    src: '/assets/aistudio/Tablet_car_cd89b323.webp',
                     alt: 'Vehicle dashboard tablet running Green Zone Traffic Madrid live low-pollution routing near Atocha',
                     label: 'In-Car Tablet Navigation Solution · Source PDF',
                     caption:
@@ -409,7 +409,7 @@ export function GreenZoneCaseStudyPage({ study }: GreenZoneCaseStudyPageProps) {
               >
                 {/* Swap file: Vehicle interior dashboard tablet showing live Madrid Atocha routing from source PDF */}
                 <img
-                  src="/assets/greenzone/in-car-tablet-navigation.png"
+                  src="/assets/aistudio/Tablet_car_cd89b323.webp"
                   alt="Vehicle dashboard tablet running Green Zone Traffic Madrid live low-pollution routing near Atocha"
                   loading="lazy"
                   decoding="async"
@@ -436,7 +436,7 @@ export function GreenZoneCaseStudyPage({ study }: GreenZoneCaseStudyPageProps) {
                 type="button"
                 onClick={() =>
                   setExpanded({
-                    src: '/assets/greenzone/destination-routing-mobile.png',
+                    src: '/assets/greenzone/destination-routing-mobile.webp',
                     alt: 'Smartphone navigation screen displaying Madrid destination search centered on Puerta de Alcalá',
                     label: 'Mobile Destination Routing · Source PDF',
                     caption:
@@ -448,7 +448,7 @@ export function GreenZoneCaseStudyPage({ study }: GreenZoneCaseStudyPageProps) {
               >
                 {/* Swap file: Mobile destination search and live Madrid map screen from source PDF */}
                 <img
-                  src="/assets/greenzone/destination-routing-mobile.png"
+                  src="/assets/greenzone/destination-routing-mobile.webp"
                   alt="Smartphone navigation screen displaying Madrid destination search centered on Puerta de Alcalá"
                   loading="lazy"
                   decoding="async"

@@ -82,7 +82,7 @@ export function CreativeDriveCaseStudyPage({ study }: CreativeDriveCaseStudyPage
         <div className="relative min-h-[460px] w-full sm:min-h-[520px] lg:min-h-[560px]">
           {/* Swap file: Lead architectural loft interior photograph representing CreativeDrive x Loft commercial staging */}
           <img
-            src={study.imageUrl ?? '/src/assets/images/venture_creativedrive_1797698578913.jpg'}
+            src={study.imageUrl ?? '/assets/aistudio/venture_creativedrive_1797698578913_27f24ddb.webp'}
             alt={study.imageAlt}
             width={1200}
             height={896}
@@ -153,7 +153,7 @@ export function CreativeDriveCaseStudyPage({ study }: CreativeDriveCaseStudyPage
             </p>
             {/* Swap file: Global client logo strip (Overstock, Portobello, Tok&Stok, Big Lots!, Mobly, Trademark Global, Leroy Merlin) extracted from source PDF */}
             <img
-              src="/assets/creativedrive/client-brands-strip.png"
+              src="/assets/aistudio/client-brands-strip2_dfdb5e62.webp"
               alt="Client logos aligned to CreativeDrive's commercial content standard: Overstock, Portobello, Tok and Stok, Big Lots, Mobly, Trademark Global, and Leroy Merlin"
               loading="lazy"
               decoding="async"
@@ -174,7 +174,7 @@ export function CreativeDriveCaseStudyPage({ study }: CreativeDriveCaseStudyPage
                   type="button"
                   onClick={() =>
                     setExpanded({
-                      src: '/assets/creativedrive/production-studio-triptych.png',
+                      src: '/assets/aistudio/CreativeDrive_Loft_Cover_7bf3482d.webp',
                       alt: 'CreativeDrive studio production triptych showing cinema camera rigs, digital staging workstation with floorplan grid, and physical set construction',
                       label: 'CreativeDrive Production Studio Network · Source PDF',
                       caption:
@@ -186,7 +186,7 @@ export function CreativeDriveCaseStudyPage({ study }: CreativeDriveCaseStudyPage
                 >
                   {/* Swap file: Commercial production studio cameras, digital floorplan workstation, and set buildout from source PDF */}
                   <img
-                    src="/assets/creativedrive/production-studio-triptych.png"
+                    src="/assets/aistudio/CreativeDrive_Loft_Cover_7bf3482d.webp"
                     alt="CreativeDrive studio production triptych showing cinema camera rigs, digital staging workstation with floorplan grid, and physical set construction"
                     loading="lazy"
                     decoding="async"
@@ -307,7 +307,7 @@ export function CreativeDriveCaseStudyPage({ study }: CreativeDriveCaseStudyPage
                 type="button"
                 onClick={() =>
                   setExpanded({
-                    src: '/assets/aistudio/Loft_Solution_1_-_HD_1080p_34bd71ac.gif',
+                    src: '/assets/aistudio/Loft_Solution_1.mp4',
                     alt: 'Animated laptop demonstration of Loft Customized Furniture interface showing interactive bedroom staging and Solicit customization flow',
                     label: 'Loft Customized Interior Staging · Cover Layer Demo',
                     caption:
@@ -318,11 +318,12 @@ export function CreativeDriveCaseStudyPage({ study }: CreativeDriveCaseStudyPage
                 className="group relative block w-full overflow-hidden bg-white text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#A66244]"
               >
                 {/* Swap file: Animated Loft Customized Furniture laptop showcase replacing static Cover Layer capture */}
-                <img
-                  src="/assets/aistudio/Loft_Solution_1_-_HD_1080p_34bd71ac.gif"
-                  alt="Animated laptop demonstration of Loft Customized Furniture interface showing interactive bedroom staging and Solicit customization flow"
-                  loading="lazy"
-                  decoding="async"
+                <video
+                  src="/assets/aistudio/Loft_Solution_1.mp4"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
                   className="aspect-[16/10] w-full object-contain p-3 transition-transform duration-500 ease-out group-hover:scale-[1.02]"
                 />
                 <span className="absolute right-3 bottom-3 inline-flex items-center gap-1 border border-[#E6D5CE] bg-white/92 px-2.5 py-1 font-mono text-[10px] tracking-[0.06em] text-[#231F1E] backdrop-blur-sm transition-colors group-hover:bg-[#1F1B1A] group-hover:text-white">
@@ -346,7 +347,7 @@ export function CreativeDriveCaseStudyPage({ study }: CreativeDriveCaseStudyPage
                 type="button"
                 onClick={() =>
                   setExpanded({
-                    src: '/assets/creativedrive/creativedrive-all-hands.png',
+                    src: '/assets/aistudio/CreadDrive_Loft_behind_the_scene_-_large_size_1_0d52c8ee.webp',
                     alt: 'CreativeDrive studio town hall bringing leadership, photography, 3D production, and engineering teams together under one roof',
                     label: 'CreativeDrive Cross-Departmental Alignment · Source PDF',
                     caption:
@@ -358,7 +359,7 @@ export function CreativeDriveCaseStudyPage({ study }: CreativeDriveCaseStudyPage
               >
                 {/* Swap file: CreativeDrive studio town-hall presentation photograph extracted from source PDF */}
                 <img
-                  src="/assets/creativedrive/creativedrive-all-hands.png"
+                  src="/assets/aistudio/CreadDrive_Loft_behind_the_scene_-_large_size_1_0d52c8ee.webp"
                   alt="CreativeDrive studio town hall bringing leadership, photography, 3D production, and engineering teams together under one roof"
                   loading="lazy"
                   decoding="async"
@@ -391,7 +392,7 @@ export function CreativeDriveCaseStudyPage({ study }: CreativeDriveCaseStudyPage
               type="button"
               onClick={() =>
                 setExpanded({
-                  src: '/assets/aistudio/Loft_Solution_2_-_HD_1080p_ffad7d37.gif',
+                  src: '/assets/aistudio/Loft_Solution_2.mp4',
                   alt: 'Animated laptop demonstration of Loft View On Plan interactive 3D architectural floorplan for a 367 square meter apartment',
                   label: 'Centerpiece Solution · View On Plan (12+ CGI Scenes)',
                   caption:
@@ -401,12 +402,13 @@ export function CreativeDriveCaseStudyPage({ study }: CreativeDriveCaseStudyPage
               aria-label="Expand visual: View On Plan Centerpiece Solution"
               className="group relative block w-full overflow-hidden bg-white text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#A66244]"
             >
-              {/* Swap file: Animated Loft View On Plan interactive 3D floorplan laptop GIF */}
-              <img
-                src="/assets/aistudio/Loft_Solution_2_-_HD_1080p_ffad7d37.gif"
-                alt="Animated laptop demonstration of Loft View On Plan interactive 3D architectural floorplan for a 367 square meter apartment"
-                loading="lazy"
-                decoding="async"
+              {/* Swap file: Animated Loft View On Plan interactive 3D floorplan laptop video */}
+              <video
+                src="/assets/aistudio/Loft_Solution_2.mp4"
+                autoPlay
+                loop
+                muted
+                playsInline
                 className="mx-auto max-h-[540px] w-full object-contain p-4 sm:p-8 transition-transform duration-500 ease-out group-hover:scale-[1.015]"
               />
               <span className="absolute right-4 bottom-4 inline-flex items-center gap-1.5 border border-[#E6D5CE] bg-white/92 px-3 py-1.5 font-mono text-[11px] tracking-[0.06em] text-[#231F1E] backdrop-blur-sm transition-colors group-hover:bg-[#1F1B1A] group-hover:text-white">
@@ -610,12 +612,24 @@ export function CreativeDriveCaseStudyPage({ study }: CreativeDriveCaseStudyPage
               <X className="h-4 w-4" aria-hidden="true" />
             </button>
             <div className="max-h-[78vh] overflow-auto bg-[#F3E6E1]/40">
-              <img
-                src={expanded.src}
-                alt={expanded.alt}
-                decoding="async"
-                className="mx-auto max-h-[76vh] w-full object-contain"
-              />
+              {expanded.src.endsWith('.mp4') ? (
+                <video
+                  src={expanded.src}
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  controls
+                  className="mx-auto max-h-[76vh] w-full object-contain"
+                />
+              ) : (
+                <img
+                  src={expanded.src}
+                  alt={expanded.alt}
+                  decoding="async"
+                  className="mx-auto max-h-[76vh] w-full object-contain"
+                />
+              )}
             </div>
             <div className="border-t border-[#E6D5CE] bg-white px-5 py-4">
               <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#8F533B]">

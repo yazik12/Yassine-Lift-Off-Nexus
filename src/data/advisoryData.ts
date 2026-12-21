@@ -4,10 +4,10 @@ export const PERSONAL_NAME = 'Yassine';
 export const BRAND_NAME = 'Lift Off Nexus';
 
 export const DEFAULT_HERO_PORTRAIT_URL =
-  '/src/assets/images/yassine_hero_portrait_1797530498499.jpg';
+  '/assets/aistudio/yassine_hero_portrait_1797530498499.webp';
 
 export const BIOGRAPHY_IMAGE_URL =
-  '/src/assets/images/yassine_biography_workspace_1797530498392.jpg';
+  '/assets/aistudio/yassine_biography_workspace_1797530498392_474049c9.webp';
 
 export const CORE_VALUE_TILES: CoreValueTile[] = [
   {
@@ -53,7 +53,7 @@ export const EXECUTION_MODULES: ExecutionModule[] = [
       'Assists buyer decisions—not a replacement for marketers. Human-led only.',
     outcomeStatement:
       'Adds a calm, structured buying-guidance layer inside an existing human-led marketing system—helping qualified buyers navigate options and reach real people faster.',
-    imageUrl: '/src/assets/images/execution_ai_cx_1797535539524.jpg',
+    imageUrl: '/assets/aistudio/execution_ai_cx_1797535539524_b6982610.webp',
     imageAlt:
       'Quiet luxury travertine lounge representing structured buyer guidance and human-led conversion',
     costlyMyth: {
@@ -78,7 +78,7 @@ export const EXECUTION_MODULES: ExecutionModule[] = [
       'Internal request & department routing that organizes real teams. Structure, not leverage.',
     outcomeStatement:
       'Organizes how real people submit requests, approve milestones, and hand off work across departments—built to serve executive judgment, never substitute for it.',
-    imageUrl: '/src/assets/images/execution_ai_executive_1797535539765.jpg',
+    imageUrl: '/assets/aistudio/execution_ai_executive_1797535539765_8d671fda.webp',
     imageAlt:
       'Minimalist dark walnut strategy room representing cross-department clarity and human-led workflow architecture',
     costlyMyth: {
@@ -103,7 +103,7 @@ export const EXECUTION_MODULES: ExecutionModule[] = [
       'Connected pipelines built after your sales policy exists. Never standalone.',
     outcomeStatement:
       'Replaces scattered tools and broken handoffs with one connected commercial engine—engineered to execute an executive sales policy, never to substitute for one.',
-    imageUrl: '/src/assets/images/capability_funnels_crm_1797531188635.jpg',
+    imageUrl: '/assets/aistudio/capability_funnels_crm_1797531188635_2204e249.webp',
     imageAlt:
       'Architectural studio desk with brushed bronze lamp and dark plaster wall representing structured CRM architecture',
     costlyMyth: {
@@ -128,7 +128,7 @@ export const EXECUTION_MODULES: ExecutionModule[] = [
       'Distribution deployed once the commercial plan is locked. No shortcuts.',
     outcomeStatement:
       'Stops burning capital on loud, desperate ads and deploys media only after unit economics, buyer targeting, and commercial margins are locked.',
-    imageUrl: '/src/assets/images/capability_traffic_acquisition_1797531188746.jpg',
+    imageUrl: '/assets/aistudio/capability_traffic_acquisition_1797531188746.webp',
     imageAlt:
       'Warm limestone architectural colonnade with rhythmic shadows representing disciplined paid and organic distribution',
     costlyMyth: {
@@ -153,9 +153,9 @@ export const EXECUTION_MODULES: ExecutionModule[] = [
       'Positioning and deal-closing architecture for real buyers. Judgment first.',
     outcomeStatement:
       'Eliminates weak positioning where founders stay busy online while struggling to close high-ticket buyers without discounting.',
-    imageUrl: '/src/assets/images/capability_brand_sales_1797531189839.jpg',
+    imageUrl: '/assets/aistudio/234235345e_516ab04d.webp',
     imageAlt:
-      'Sculptural walnut executive advisory salon with limestone walls representing quiet authority and closing policy',
+      'Yassine in his private workspace mapping brand positioning, qualification, and price-floor policy on a whiteboard while aligning four remote execution specialists',
     costlyMyth: {
       headline: 'Visibility without commercial posture turns principals into unpaid advisors.',
       detail:
@@ -178,7 +178,7 @@ export const EXECUTION_MODULES: ExecutionModule[] = [
       'Clear team roles and right-sized micro-processes. Support, not the engine.',
     outcomeStatement:
       'Exposes the myth that hiring cheaper bodies, replacing judgment with AI, or cutting corners creates compounding margin.',
-    imageUrl: '/src/assets/images/capability_team_systems_1797531189333.jpg',
+    imageUrl: '/assets/aistudio/capability_team_systems_1797531189333_112c41b0.webp',
     imageAlt:
       'Minimalist warm oak and blackened steel architectural corridor representing aligned internal systems',
     costlyMyth: {
@@ -204,7 +204,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     industry: 'Aesthetic Dentistry',
     name: 'Aura Dental Collective',
     kind: 'b2b',
-    imageUrl: '/src/assets/images/venture_aura_dental_1797530499544.jpg',
+    imageUrl: '/assets/aistudio/venture_aura_dental_1797530499544_2518f78e.webp',
     imageAlt: 'Minimalist warm travertine and oak private aesthetic dental consultation lounge',
     summary:
       'Replaced discount-driven churn with a structured financial plan, consultation positioning, and high-trust patient acquisition model.',
@@ -285,7 +285,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     industry: 'Enterprise & B2B Commerce',
     name: 'Accenture Song',
     kind: 'b2b',
-    imageUrl: '/src/assets/images/venture_accenture_song_1797698579149.jpg',
+    imageUrl: '/assets/aistudio/venture_accenture_song_1797698579149_bac285f1.webp',
     imageAlt:
       'Minimalist warm limestone showroom interior with oak seating and tablet displaying spatial layout geometry',
     summary:
@@ -387,22 +387,22 @@ export const CASE_STUDIES: CaseStudy[] = [
     },
     visualLayout: {
       heroImage: {
-        src: '/assets/aistudio/Accenture_Song_AR_Flooring_33fca73c.gif',
+        src: '/assets/aistudio/Accenture_Song_AR_Flooring.mp4',
         alt: 'Animated mobile augmented reality flooring demo showing full-room tile surface previews in real time',
         label: 'Full-Space AR Flooring · Live AR Demo',
         caption:
           'Allowing shoppers to preview real-scale flooring transformations across their entire room before committing to checkout.',
         fit: 'contain',
         surface: 'white',
-        backdropSrc: '/assets/aistudio/Accenture_Song_Case_Study_Background_516439dd.jpg',
+        backdropSrc: '/assets/aistudio/Accenture_Song_Case_Study_Background_516439dd_28d36cce.webp',
       },
       brandsStrip: {
-        src: '/assets/accenture/client-brands-strip.png',
+        src: '/assets/aistudio/client-brands-strip_6bd8dd58.webp',
         alt: 'Retailer logos referenced under the Accenture Song content standard: Walmart, Target, Modway, Art.com, Wayfair, The Home Depot, and Island Stone',
         heading: 'Retailers Referenced Under This Content Standard · Source PDF',
       },
       contextVisual: {
-        src: '/assets/accenture/ar-desk-prototype.png',
+        src: '/assets/aistudio/Accenture_Song_Cover_45d5fe23.webp',
         alt: 'Workspace proof of concept showing real-scale augmented reality product metadata overlaid on an Accenture desk environment',
         label: 'Real-World Spatial Prototype · Source PDF',
         caption:
@@ -414,7 +414,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       galleryHeading: 'Production Scale, Spatial Tools & Cross-Functional Delivery',
       galleryRowOne: [
         {
-          src: '/assets/aistudio/Accenture_Song_Cover_Layer_7036f4e7.gif',
+          src: '/assets/aistudio/Accenture_Song_Cover_Layer.mp4',
           alt: 'Animated Cover Layer production workspace demonstrating reusable room templates for scalable furniture staging',
           label: 'Cover Layer Production System · Live Demo',
           caption:
@@ -423,7 +423,7 @@ export const CASE_STUDIES: CaseStudy[] = [
           surface: 'white',
         },
         {
-          src: '/assets/aistudio/Accenture_Song_Augmented_Reality_Clipping_after_animation_038eab2f.gif',
+          src: '/assets/aistudio/Accenture_Song_Augmented_Reality.mp4',
           alt: 'Animated mobile augmented reality demo placing a real-scale furniture piece inside a living room space',
           label: 'Interactive Product AR Demo',
           caption:
@@ -434,7 +434,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       ],
       galleryRowTwo: [
         {
-          src: '/assets/accenture/production-studio-rig.png',
+          src: '/assets/aistudio/Accenture_Song_memories_1_92a4d714.webp',
           alt: 'Minimalist commercial photography studio equipped with softbox lighting and workstation rigs for 3D asset capture',
           label: 'Commercial Capture Studio',
           caption:
@@ -443,7 +443,7 @@ export const CASE_STUDIES: CaseStudy[] = [
           objectPosition: 'object-top',
         },
         {
-          src: '/assets/accenture/delivery-team-photo.png',
+          src: '/assets/aistudio/Accenture_Song_memories_3_b725046d.webp',
           alt: 'Accenture Song cross-departmental delivery team standing outdoors after project milestone delivery',
           label: 'Cross-Departmental Delivery Team',
           caption:
@@ -453,7 +453,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         },
       ],
       showcaseBanner: {
-        src: '/src/assets/images/venture_accenture_song_1797698579149.jpg',
+        src: '/assets/aistudio/venture_accenture_song_1797698579149_bac285f1.webp',
         alt: 'Minimalist warm limestone showroom interior with oak seating and spatial layout tablet representing enterprise retail deployment',
         label: 'Enterprise Retail Deployment · Commercial Architecture',
         caption:
@@ -492,7 +492,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     industry: 'Commercial & E-Commerce',
     name: 'CreativeDrive',
     kind: 'b2b',
-    imageUrl: '/src/assets/images/venture_creativedrive_1797698578913.jpg',
+    imageUrl: '/assets/aistudio/venture_creativedrive_1797698578913_27f24ddb.webp',
     imageAlt:
       'Sunlit modern residential loft interior with plaster walls, linen seating, terracotta vessel, and architectural floor plan table',
     summary:
@@ -601,7 +601,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     industry: 'Market & Mobility Solution',
     name: 'Green Zone Traffic Madrid',
     kind: 'b2b',
-    imageUrl: '/src/assets/images/venture_greenzone_madrid_1797698580568.jpg',
+    imageUrl: '/assets/aistudio/venture_greenzone_madrid_1797698580568_e1ffa7c1.webp',
     imageAlt:
       'Sunlit classical limestone boulevard in Madrid with lush plane trees and sleek electric urban sedan',
     summary:
