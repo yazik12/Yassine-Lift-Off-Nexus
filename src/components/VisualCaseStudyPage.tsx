@@ -485,20 +485,30 @@ export function VisualCaseStudyPage({ study }: VisualCaseStudyPageProps) {
                 <iframe
                   src={layout.featuredVideo.embedUrl}
                   title={layout.featuredVideo.title}
-                  loading="lazy"
+                  loading="eager"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                   referrerPolicy="strict-origin-when-cross-origin"
                   allowFullScreen
                   className="h-full w-full border-0"
                 />
               </div>
-              <figcaption className="flex flex-col gap-1 border-t border-[#E6D5CE] bg-white px-5 py-4 sm:flex-row sm:items-center sm:justify-between sm:gap-6">
+              <figcaption className="flex flex-col gap-2 border-t border-[#E6D5CE] bg-white px-5 py-4 sm:flex-row sm:items-center sm:justify-between sm:gap-6">
                 <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#8F533B]">
                   {layout.featuredVideo.title}
                 </span>
-                <span className="text-xs leading-relaxed text-[#595350]">
-                  {layout.featuredVideo.caption}
-                </span>
+                <div className="flex flex-wrap items-center gap-4">
+                  <span className="text-xs leading-relaxed text-[#595350]">
+                    {layout.featuredVideo.caption}
+                  </span>
+                  <a
+                    href={layout.featuredVideo.embedUrl.replace('/embed/', '/watch?v=').split('?rel=0')[0]}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="whitespace-nowrap font-mono text-[11px] uppercase tracking-[0.08em] text-[#8F533B] underline decoration-[#E6D5CE] underline-offset-4 transition-colors hover:text-[#231F1E]"
+                  >
+                    Watch on YouTube ↗
+                  </a>
+                </div>
               </figcaption>
             </figure>
           </div>
@@ -622,7 +632,6 @@ export function VisualCaseStudyPage({ study }: VisualCaseStudyPageProps) {
                   loop
                   muted
                   playsInline
-                  controls
                   className={`relative z-10 mx-auto max-h-[76vh] object-contain ${
                     expandedAsset.backdropSrc ? 'w-auto max-w-full py-4' : 'w-full'
                   }`}

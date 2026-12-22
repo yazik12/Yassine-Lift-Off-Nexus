@@ -619,7 +619,6 @@ export function CreativeDriveCaseStudyPage({ study }: CreativeDriveCaseStudyPage
                   loop
                   muted
                   playsInline
-                  controls
                   className="mx-auto max-h-[76vh] w-full object-contain"
                 />
               ) : (

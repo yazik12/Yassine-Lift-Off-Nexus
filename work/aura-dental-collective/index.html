@@ -261,6 +261,43 @@ header { z-index: 9990 !important; }
   from { opacity: 0.45; transform: translateY(4px); }
   to { opacity: 1; transform: translateY(0); }
 }
+
+/* Pure-CSS :has() hover preview for 5-Stage Commercial Roadmap (works even if JS is stripped!) */
+.aura-stage-grid:has(label[for="aura-stage-0"]:hover) ~ .aura-stage-panels .aura-stage-panel,
+.aura-stage-grid:has(label[for="aura-stage-1"]:hover) ~ .aura-stage-panels .aura-stage-panel,
+.aura-stage-grid:has(label[for="aura-stage-2"]:hover) ~ .aura-stage-panels .aura-stage-panel,
+.aura-stage-grid:has(label[for="aura-stage-3"]:hover) ~ .aura-stage-panels .aura-stage-panel,
+.aura-stage-grid:has(label[for="aura-stage-4"]:hover) ~ .aura-stage-panels .aura-stage-panel {
+  display: none !important;
+}
+.aura-stage-grid:has(label[for="aura-stage-0"]:hover) ~ .aura-stage-panels .aura-stage-panel[data-stage="0"],
+.aura-stage-grid:has(label[for="aura-stage-1"]:hover) ~ .aura-stage-panels .aura-stage-panel[data-stage="1"],
+.aura-stage-grid:has(label[for="aura-stage-2"]:hover) ~ .aura-stage-panels .aura-stage-panel[data-stage="2"],
+.aura-stage-grid:has(label[for="aura-stage-3"]:hover) ~ .aura-stage-panels .aura-stage-panel[data-stage="3"],
+.aura-stage-grid:has(label[for="aura-stage-4"]:hover) ~ .aura-stage-panels .aura-stage-panel[data-stage="4"] {
+  display: block !important;
+  animation: cssFadeSwap 180ms ease both;
+}
+.aura-stage-grid label[for^="aura-stage-"]:hover {
+  border-color: #111214 !important;
+  background-color: #111214 !important;
+  color: #ffffff !important;
+}
+.aura-stage-grid label[for^="aura-stage-"]:hover h3 { color: #ffffff !important; }
+.aura-stage-grid label[for^="aura-stage-"]:hover p,
+.aura-stage-grid label[for^="aura-stage-"]:hover span { color: #C5AA7A !important; }
+.aura-stage-grid label[for^="aura-stage-"]:hover svg { color: #C5AA7A !important; }
+
+/* While hovering a different stage card, visually preview ONLY the hovered card as dark */
+.aura-stage-grid:has(label[for^="aura-stage-"]:hover) label[for^="aura-stage-"]:not(:hover) {
+  border-color: #D9D6CE !important;
+  background-color: #F6F5F1 !important;
+  color: #111214 !important;
+}
+.aura-stage-grid:has(label[for^="aura-stage-"]:hover) label[for^="aura-stage-"]:not(:hover) h3 { color: #111214 !important; }
+.aura-stage-grid:has(label[for^="aura-stage-"]:hover) label[for^="aura-stage-"]:not(:hover) p { color: #4E4C47 !important; }
+.aura-stage-grid:has(label[for^="aura-stage-"]:hover) label[for^="aura-stage-"]:not(:hover) span { color: #7B6239 !important; }
+.aura-stage-grid:has(label[for^="aura-stage-"]:hover) label[for^="aura-stage-"]:not(:hover) svg { color: #7B6239 !important; }
 </style>
   </head>
   <body class="bg-[#FAF3F1] text-[#231F1E] antialiased selection:bg-[#D59170]/20 selection:text-[#231F1E]">
@@ -587,7 +624,7 @@ header { z-index: 9990 !important; }
                 <span class="uppercase text-[#C5AA7A]">Real Reel</span>
               </div>
               <div class="relative aspect-[9/16] w-full overflow-hidden bg-[#0D0E10]">
-                <video id="aura-ad1-video" src="../../public/assets/aistudio/45345dr_295360b8.mp4" poster="../../public/assets/aistudio/Screenshot_2026-12-19_at_18.52.18_7e09350f.webp" controls playsinline preload="metadata" aria-label="Dr. Victoria Rose Veytsman inside her studio with a patient showcasing aesthetic smile transformation trust" class="h-full w-full bg-[#0D0E10] object-cover object-center"></video>
+                <video id="aura-ad1-video" src="../../public/assets/aistudio/45345dr_295360b8.mp4#t=0.5" controls playsinline preload="metadata" aria-label="Dr. Victoria Rose Veytsman inside her studio with a patient showcasing aesthetic smile transformation trust" class="h-full w-full bg-[#0D0E10] object-cover object-center"></video>
               </div>
               <div class="mt-2 border-t border-[#2E3035] bg-[#111214] px-3 py-2.5">
                 <p class="font-mono text-[10px] uppercase tracking-[0.12em] text-[#C5AA7A]">Patient Acquisition · @drvictoriadds Reel &amp; Paid Social</p>
