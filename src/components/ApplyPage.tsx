@@ -76,7 +76,7 @@ export function ApplyPage() {
           </div>
 
           <div className="lg:col-span-7">
-            <div className="relative min-h-[650px] border border-[#E6D5CE] bg-white p-4 sm:p-6 lg:p-8">
+            <div className="relative min-h-[840px] border border-[#E6D5CE] bg-white p-4 sm:p-6 lg:p-8">
               {!isLoaded && (
                 <div className="absolute inset-0 z-10 flex flex-col items-center justify-center bg-white/90 backdrop-blur-xs">
                   <Loader2 className="h-6 w-6 animate-spin text-[#8F533B]" aria-hidden="true" />
@@ -88,13 +88,25 @@ export function ApplyPage() {
               <iframe
                 src="https://app.automatenexuscrm.com/form/0a6450d6-5132-49c5-9392-f1613ec01fb0"
                 width="100%"
-                height="650px"
-                style={{ border: 'none', borderRadius: '4px' }}
+                height="840px"
+                loading="eager"
+                style={{ border: 'none', borderRadius: '4px', display: 'block', width: '100%', minHeight: '840px' }}
                 title="Business Clients Request for service"
                 onLoad={() => setIsLoaded(true)}
                 data-ax-visit
               />
             </div>
+            <p className="mt-3 text-center font-mono text-[11px] tracking-[0.06em] text-[#595350]">
+              Trouble viewing the embedded form?{' '}
+              <a
+                href="https://app.automatenexuscrm.com/form/0a6450d6-5132-49c5-9392-f1613ec01fb0"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#8F533B] underline decoration-[#E6D5CE] underline-offset-4 transition-colors hover:text-[#231F1E]"
+              >
+                Open inquiry form directly ↗
+              </a>
+            </p>
           </div>
         </section>
       </div>
